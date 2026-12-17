@@ -19,6 +19,5 @@ disafronov/ansible_role-rsyncd
 disafronov/ansible_role-ssl_refresher
 disafronov/ansible_role-systemd_journald
 disafronov/ansible_role-systemd_resolved
-disafronov/ansible_role-template
 disafronov/ansible_role-unattended_upgrades
 disafronov/ansible_role-wireguard
