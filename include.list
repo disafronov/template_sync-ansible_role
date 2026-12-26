@@ -3,7 +3,6 @@
 .github/workflows/assign-pr.yml
 .github/workflows/breakage.yml
 .github/workflows/semantic.yml
-.github/workflows/force-release-pr.yml
 .requirements/
 .requirements/**
 .github/workflows/review-pr.yml
