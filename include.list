@@ -6,3 +6,4 @@
 .github/workflows/force-release-pr.yml
 .requirements/
 .requirements/**
+.github/workflows/review-pr.yml
